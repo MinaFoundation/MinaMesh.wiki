@@ -1,2 +1,2 @@
 ---
-<div align="center"><i>Mina Mesh</i></div>
+_Found something unclear or outdated? Please [open an issue](https://github.com/MinaFoundation/MinaMesh/issues/new)_
